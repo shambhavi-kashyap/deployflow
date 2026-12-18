@@ -1,0 +1,29 @@
+# IDEs & Editors
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# Java / Maven (deployflow-api)
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# Node / Vite / React (frontend)
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
